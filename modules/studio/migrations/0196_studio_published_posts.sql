@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS studio_published_posts (id text PRIMARY KEY, task_id text, platform text NOT NULL, post_id text, url text, published_at timestamptz NOT NULL, next_review_at timestamptz, created_at timestamptz NOT NULL DEFAULT now());

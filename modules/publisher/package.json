@@ -1,0 +1,15 @@
+{
+  "name": "@aihot/publisher",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./module.ts": "./module.ts",
+    "./server.ts": "./server.ts",
+    "./web.tsx": "./web.tsx",
+    "./backend/*": "./backend/*"
+  },
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}

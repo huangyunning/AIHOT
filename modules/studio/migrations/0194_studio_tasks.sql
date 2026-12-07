@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS studio_tasks (id text PRIMARY KEY, topic text NOT NULL, platforms jsonb NOT NULL DEFAULT '[]'::jsonb, style text NOT NULL DEFAULT '', note text, status text NOT NULL DEFAULT 'pending', created_at timestamptz NOT NULL DEFAULT now(), updated_at timestamptz NOT NULL DEFAULT now());

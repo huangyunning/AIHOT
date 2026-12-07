@@ -3,6 +3,10 @@
   "private": true,
   "type": "module",
   "sideEffects": false,
+  "dependencies": {
+    "@aihot/studio": "*",
+    "@aihot/publisher": "*"
+  },
   "exports": {
     ".": "./site.ts",
     "./models": "./models.ts",

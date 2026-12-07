@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS review_jobs (id text PRIMARY KEY, post_id text NOT NULL, platform text NOT NULL, kind text NOT NULL, due_at timestamptz NOT NULL, status text NOT NULL DEFAULT 'pending', claimed_at timestamptz, finished_at timestamptz, error text, created_at timestamptz NOT NULL DEFAULT now());

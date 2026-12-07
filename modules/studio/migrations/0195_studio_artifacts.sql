@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS studio_artifacts (id text PRIMARY KEY, task_id text NOT NULL REFERENCES studio_tasks (id) ON DELETE CASCADE, kind text NOT NULL, content text NOT NULL, created_at timestamptz NOT NULL DEFAULT now());

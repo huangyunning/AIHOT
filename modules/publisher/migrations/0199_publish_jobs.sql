@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS publish_jobs (id text PRIMARY KEY, task_id text NOT NULL, artifact_kind text NOT NULL, platform text NOT NULL, status text NOT NULL DEFAULT 'draft', planned_at timestamptz NOT NULL DEFAULT now(), submitted_at timestamptz, media_id text, url text, error text, created_at timestamptz NOT NULL DEFAULT now(), updated_at timestamptz NOT NULL DEFAULT now());

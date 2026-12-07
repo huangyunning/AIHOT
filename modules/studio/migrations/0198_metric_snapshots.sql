@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS metric_snapshots (id bigserial PRIMARY KEY, post_id text NOT NULL, kind text NOT NULL, metrics jsonb NOT NULL DEFAULT '{}'::jsonb, captured_at timestamptz NOT NULL DEFAULT now(), created_at timestamptz NOT NULL DEFAULT now());

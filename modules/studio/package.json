@@ -1,0 +1,12 @@
+{
+  "name": "@aihot/studio",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./module.ts": "./module.ts",
+    "./server.ts": "./server.ts",
+    "./web.tsx": "./web.tsx",
+    "./backend/*": "./backend/*"
+  }
+}

@@ -3,4 +3,7 @@
 // pages' parts. Each list keeps the order its entries appear in on the site.
 import type { ModuleDeclaration } from "@aihot/contracts/modules";
 
-export const MODULES: readonly ModuleDeclaration[] = [];
+import studio from "@aihot/studio/module.ts";
+import publisher from "@aihot/publisher/module.ts";
+
+export const MODULES: readonly ModuleDeclaration[] = [studio, publisher];
